@@ -1,0 +1,10 @@
+{
+  "name": "zhouyi",
+  "version": "1.0.0",
+  "description": "周易起卦解卦网站",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {}
+}
